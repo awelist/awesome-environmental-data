@@ -43,6 +43,7 @@ Historical climate observations, gridded reanalysis models, and global circulati
 - [NOAA NCEI Climate Data Online](https://www.ncdc.noaa.gov/cdo-web/) — Access to global historical weather station summaries, temperature anomalies, and precipitation records.
 - [CHIRPS (UCSB Climate Hazards Group)](https://www.chc.ucsb.edu/data/chirps) — Quasi-global rainfall dataset combining satellite imagery with in-situ station data for trend analysis.
 - [CMIP6 (WCRP)](https://pcmdi.llnl.gov/CMIP6/) — Coupled Model Intercomparison Project Phase 6 repository hosting global climate projection scenarios.
+- [US Hard-Freeze Pipe Risk & FEMA Flood Claims Dataset](https://github.com/founden-bot/us-water-damage-freeze-data) - Open CC BY 4.0 CSV dataset covering 2,808 US cities and 51 states combining NOAA 1991-2020 freeze normals, OpenFEMA NFIP flood payouts, and Census ACS housing age.
 
 ## Terrestrial & Biodiversity Datasets
 
