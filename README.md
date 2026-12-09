@@ -43,7 +43,7 @@ Historical climate observations, gridded reanalysis models, and global circulati
 - [NOAA NCEI Climate Data Online](https://www.ncdc.noaa.gov/cdo-web/) — Access to global historical weather station summaries, temperature anomalies, and precipitation records.
 - [CHIRPS (UCSB Climate Hazards Group)](https://www.chc.ucsb.edu/data/chirps) — Quasi-global rainfall dataset combining satellite imagery with in-situ station data for trend analysis.
 - [CMIP6 (WCRP)](https://pcmdi.llnl.gov/CMIP6/) — Coupled Model Intercomparison Project Phase 6 repository hosting global climate projection scenarios.
-- [US Hard-Freeze Pipe Risk & FEMA Flood Claims Dataset](https://github.com/founden-bot/us-water-damage-freeze-data) - Open CC BY 4.0 CSV dataset covering 2,808 US cities and 51 states combining NOAA 1991-2020 freeze normals, OpenFEMA NFIP flood payouts, and Census ACS housing age.
+- [US 2027 Winter Pipe-Freeze, FEMA Flood & Water-Damage Cost Dataset](https://github.com/founden-bot/us-water-damage-freeze-data) - Open CC BY 4.0 CSV/JSON dataset ([Zenodo DOI 10.5281/zenodo.24989384](https://zenodo.org/records/24989384)) covering 2,808 US cities combining NOAA 1991-2020 hard-freeze normals, OpenFEMA NFIP flood claims, Census ACS pre-1970 housing age, and BEA regional repair price levels, with an interactive ZIP lookup at [WaterDamageRepair.Now](https://waterdamagerepair.now/freeze-check).
 
 ## Terrestrial & Biodiversity Datasets
 
